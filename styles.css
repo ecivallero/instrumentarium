@@ -41,34 +41,7 @@ background-repeat: no-repeat;
 .site-header1 {
 width: 100%;
 padding-top: 18.48%;
-background-image: url("/img/cabecerablog.png");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-}
-
-.site-header2 {
-width: 100%;
-padding-top: 18.48%;
-background-image: url("/img/cabeceracron.png");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-}
-
-.site-header3 {
-width: 100%;
-padding-top: 18.48%;
-background-image: url("/img/cabecerablogen.png");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-}
-
-.site-header4 {
-width: 100%;
-padding-top: 18.48%;
-background-image: url("/img/cabeceracronen.png");
+background-image: url("/img/cabeceraep.png");
 background-size: cover;
 background-position: center;
 background-repeat: no-repeat;
